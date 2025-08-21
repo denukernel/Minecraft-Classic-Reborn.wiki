@@ -10,3 +10,11 @@ here's list of features in this project.
 - all first starts redirects to it, minecraft indev feature.
 - you can quit to main menu by pause screen.
 - if you had an world, minecraft automatically loads it.
+## Items
+- a feature from minecraft indev.
+- apples can heal player by 2 hearts (4 health)
+- swords can damage mobs more.
+- mining axe can mine stone blocks faster.
+- shovel can mine grass, sand, gravel faster.
+- pigs drop apple when killed.
+- survival mode spawns with simple tools and 3 apples in inventory.
