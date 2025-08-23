@@ -2,9 +2,8 @@ here's list of features in this project.
 
 - F2 to take screenshot (takes a screenshot and saves to screenshots folder in %appdata%/mcraft/client (minecraft base folder)
 ## Day Night Cycle
-- Simple feature but it's functionless at this point, stars might be misplaced and hostile mobs can still spawn at any time regradless it's night or not and never takes damage and despawns at sun, it's just pure function.
-- Moon and sun never introduced due to rendering issues, they were misplaced in the void and the void can be only seen by modifying the game or map editors, so there's point.
-- Day light cycle flies faster than normal minecraft due it's non-functional this time. (every 7 seconds changes the day and night)
+- A cycle that controls mob spawn, hostile mobs spawn at night and updates every 5 minutes or maybe 10.
+- Zombies and skeletons take damage in sunlight, creepers decay down to leaves in sunlight, spiders despawn in daytime.
 ## Lightning (from december 2009 0.31)
 - Simple lightning that was on day night cycle. and dark areas such as cave, lava blocks don't even light up at this point.
 ## Main Menu Screen
