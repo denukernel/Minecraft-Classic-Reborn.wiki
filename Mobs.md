@@ -10,5 +10,6 @@ Mobs are a natural entity on minecraft classic 0.30, they have ai and can do any
 - Villager (same ai as animals, can't even do anything)
 - Spider 
 - Human (unspawnable by any means)
+- Unused variations of zombies (unspawnable even with commands)
 ## Spawning
 - Villagers spawn at house structure in 1-2 groups.
