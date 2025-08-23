@@ -34,3 +34,6 @@ Unused features are features that never got added in real minecraft classic rebo
 ### Items
 - items cannot be obtained on creative mode, they're not in creative inventory, but commands can get them in the creative inventory.
 - there's an unused item on game's code called EMPTY, give command can't give that item, attempting to hack the inventory in the game gives you a textureless item with no functionally at all.
+
+## Debug Keys
+- Pressing B can spawn a TNT Thrower on front of player.
