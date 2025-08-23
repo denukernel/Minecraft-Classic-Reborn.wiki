@@ -1,8 +1,7 @@
 Zombie is a hostile mob in minecraft classic 0.30.
 ## Abilities
--chases the player and attacks them.
--killing them awards score.
-
+- chases the player and attacks them.
+- killing them awards score.
 ## Spawning
 - Zombies only spawn at night.
 ## Release history
