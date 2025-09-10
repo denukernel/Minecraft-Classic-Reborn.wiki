@@ -2,9 +2,6 @@
 
 This guide explains how to safely add new mobs to **Minecraft-Classic-Reborn** without breaking stability.  
 
-**Note:** This project is not affiliated with Mojang or Microsoft.  
-All rights to the original game belong to Mojang AB / Microsoft.
-
 ---
 
 ## Required Tools
